@@ -1,11 +1,11 @@
 # ianngonethong
 # Hi, I'm Ian 
 
-I am a recent graduate from UC Davis where I studied Cognitive Science with a computational focus, with a minor in Social Science Data Analysis and Visualization. I an interested in data engineering, machine learning, and data analytics. 
+I am a recent graduate from UC Davis where I studied Cognitive Science with a computational focus, with a minor in Social Science Data Analysis and Visualization. 
 
 ## Technical Interests
-- Data pipelines 
+- Data Science 
 - AI/ML pipelines
-- Containerized applications
+- Data pipelines
 - Production-grade data workflows
 
