@@ -7,5 +7,5 @@ I am a recent graduate from UC Davis where I studied Cognitive Science with a co
 - Data Science 
 - AI/ML pipelines
 - Data pipelines
-- Production-grade data workflows
+
 
